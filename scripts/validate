@@ -36,7 +36,9 @@ PATTERN_CATALOGUE = "skills/ai-writing-tells-check/references/tells.md"
 USER_SUPPLIED = {"references/brand-rules.md"}                 # created by the user from the template; the skill stops if it is missing
 MAX_BODY = 20000                                              # declarative-agent limit, the strictest documented Microsoft cap
 STORE_OK = {"mgyzb", "kpfpi"}
-UTM = "utm_source=github&utm_medium=readme&utm_campaign=office-skills"
+# Every store link carries the repo's campaign tag. utm_medium names the placement: readme for the
+# README, setup_guide for a setup page such as org-deploy/README.md.
+UTM = re.compile(r"utm_source=github&utm_medium=(readme|setup_guide)&utm_campaign=office-skills(?![A-Za-z0-9_-])")
 GUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$", re.I)
 
 def check_skill(d):
@@ -196,7 +198,7 @@ def main():
                 fails.append(f"{p.relative_to(ROOT)}: em or en dash (house style: commas, colons or parentheses)")
             for slug, tail in re.findall(r"store\.kesslernity\.com/l/([A-Za-z0-9-]+)(\S*)", t):
                 if slug not in STORE_OK: fails.append(f"{p.relative_to(ROOT)}: store link /l/{slug} is not on the verified list")
-                if UTM not in tail: fails.append(f"{p.relative_to(ROOT)}: store link /l/{slug} lacks {UTM}")
+                if not UTM.search(tail): fails.append(f"{p.relative_to(ROOT)}: store link /l/{slug} lacks utm_source=github&utm_medium=<readme|setup_guide>&utm_campaign=office-skills")
     zips = []
     if "--no-dist" not in sys.argv and DIST.exists():
         zips = sorted(DIST.rglob("*.zip"))
