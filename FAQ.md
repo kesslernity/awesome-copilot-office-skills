@@ -32,7 +32,7 @@ In order of how often it is the cause:
 
 ## Why does Copilot answer without my skill, or stop halfway?
 
-The skill is listed, but the answer does not follow it. Five checks, in this order:
+The skill is listed, but the answer does not follow it. Start with whichever of these fits.
 
 1. **Call it by name.** Type `@` and the skill name, then your request, for example
    `@reconciliation-check does this tie?`. Copilot picks a skill on its own only when your request
@@ -45,7 +45,7 @@ The skill is listed, but the answer does not follow it. Five checks, in this ord
 4. **Select Refresh after an edit.** If you changed a file in the OneDrive Skills folder, select
    **Refresh** in **Custom skills**, or Copilot keeps reading the old version.
 5. **It may be waiting for you.** Every skill stops at a human approval checkpoint and shows what it
-   would change. Reply to approve, and it carries on. The reporting skills never edit at all, so a
+   would change. Reply to approve and it continues. The reporting skills never edit at all, so a
    report with no changes is the expected result.
 
 ## Do custom skills need Microsoft 365 Copilot Premium?

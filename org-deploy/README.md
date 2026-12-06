@@ -51,7 +51,7 @@ You get one package per skill in `dist/org/<skill>.zip`, matching Microsoft's si
 
 Start with a small pilot group. AI prepares, people decide: these skills draft and stop for approval, but your own review of each skill's text before deployment is still the control that matters.
 
-Optional, paid: if you also run the wider Copilot rollout in your organisation, the [Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=setup_guide&utm_campaign=office-skills&utm_content=deployment_kit_org_deploy), $97, is my kit for that job. I am the author and the seller.
+Optional, paid: if you also run the wider Copilot rollout in your organisation, the [Copilot Deployment Kit](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=setup_guide&utm_campaign=office-skills&utm_content=deployment_kit_org_deploy), $97, is a 90-day rollout roadmap with field guides and a governance checklist. I am the author and the seller.
 
 ## Governance notes
 
