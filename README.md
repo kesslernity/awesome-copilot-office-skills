@@ -206,7 +206,7 @@ changes.
 
 ## Skill not showing up?
 
-In order of how often it is the cause: your Office display language is not English (Excel only); the folder name does not match the `name` inside `SKILL.md`; you did not select **Refresh** after editing in OneDrive; or the zip shape is wrong, which is why both shapes ship. Longer answers in [FAQ.md](FAQ.md).
+In order of how often it is the cause: your Office display language is not English (Excel only); the folder name does not match the `name` inside `SKILL.md`; you did not select **Refresh** after editing in OneDrive; or the zip shape is wrong, which is why both shapes ship. Longer answers in [FAQ.md](FAQ.md). If the skill is listed but Copilot answers without it, see [the five checks in the FAQ](FAQ.md#why-does-copilot-answer-without-my-skill-or-stop-halfway).
 
 ## Known limits
 

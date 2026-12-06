@@ -30,6 +30,24 @@ In order of how often it is the cause:
 4. **Zip shape.** Which shape PowerPoint's Add skill accepts is **Unconfirmed**, which is why this
    repository ships both `dist/personal/` (folder at the top) and `dist/root/` (SKILL.md at the root).
 
+## Why does Copilot answer without my skill, or stop halfway?
+
+The skill is listed, but the answer does not follow it. Start with whichever of these fits.
+
+1. **Call it by name.** Type `@` and the skill name, then your request, for example
+   `@reconciliation-check does this tie?`. Copilot picks a skill on its own only when your request
+   matches its description.
+2. **Check it is switched on.** In **Manage plugins & skills**, a skill that is switched off is not
+   used automatically. In Excel you can still call it with an at mention; in PowerPoint switching it
+   off also hides it from the menu.
+3. **Ask in the description's words.** Each `description` is written as a trigger: Copilot matches
+   your request against it, so reuse its words.
+4. **Select Refresh after an edit.** If you changed a file in the OneDrive Skills folder, select
+   **Refresh** in **Custom skills**, or Copilot keeps reading the old version.
+5. **It may be waiting for you.** Every skill stops at a human approval checkpoint and shows what it
+   would change. Reply to approve and it continues. The reporting skills never edit at all, so a
+   report with no changes is the expected result.
+
 ## Do custom skills need Microsoft 365 Copilot Premium?
 
 **Unconfirmed.** What is documented: a *Copilot Chat (Basic)* account has no Copilot in Word, Excel,
