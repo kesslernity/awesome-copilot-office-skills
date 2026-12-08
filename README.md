@@ -238,3 +238,11 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), and start from [templates/SKILL.templat
 Store pages carry their own terms, separate from this repository's licence.
 
 <sub>Content licensed CC BY-SA 4.0. Not affiliated with, or endorsed by, Microsoft, Anthropic, OpenAI, GitHub, Google or Mistral AI.</sub>
+
+---
+
+Free to use under this repository's license. No account, no email.
+
+Running Copilot inside one organization? Ready-made rollout, cost and agent-security kits: [kesslernity.com/store](https://www.kesslernity.com/store?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-office-skills&utm_content=footer)
+
+Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-office-skills&utm_content=footer) licenses the kits for paid client work.
