@@ -10,6 +10,10 @@
 
 This is a community library, not affiliated with or endorsed by Microsoft. Every vendor claim below names its source and the date it was read (24 October 2026). Anything not documented is marked **Unconfirmed**.
 
+**Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=office-skills&utm_content=first_screen_free) is the four-step loop everything below assumes. One printable page.
+
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=office-skills&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
 ---
 
 ## Try one in 60 seconds
